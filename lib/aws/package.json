@@ -30,7 +30,7 @@
     "@kelchy/common": "^1.0.0",
     "@kelchy/log": "^1.0.3",
     "aws-sdk": "^2.1363.0",
-    "nodemailer": "^7.0.11"
+    "nodemailer": "^10.1.4"
   },
   "devDependencies": {
     "@kelchy/pre-commit": "^1.2.4",
