@@ -27,7 +27,7 @@
     "license": "GPLv3",
     "dependencies": {
         "@kelchy/log": "^1.0.3",
-        "snowflake-sdk": "^1.9.3"
+        "snowflake-sdk": "^3.3.0"
     },
     "devDependencies": {
         "@kelchy/pre-commit": "^1.2.4",
